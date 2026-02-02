@@ -1,0 +1,17 @@
+n
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f4f4f4;
+}
+.header {
+  background-color: #495E57;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+button {
+  background-color: #F4CE14;
+  padding: 10px;
+  font-weight: bold;
+}
